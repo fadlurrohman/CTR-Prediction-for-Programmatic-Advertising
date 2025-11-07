@@ -89,15 +89,6 @@ ctr_prediction_appier/
 └── README.md
 ```
 
-## 7. How This Relates to Appier
-
-- Shows **Python + Pandas + (optionally) PySpark-like thinking** via data prep.
-- Uses **SQL-like aggregations** (you can easily port logic to SQL).
-- Demonstrates **ML for CTR prediction**, relevant to RTB and Ad Cloud optimization.
-- Provides a **dashboard and report**, showing that you can communicate insights
-  to different stakeholders (product, sales, customers).
-
-
 ## 8. PySpark Aggregation Demo
 
 ```bash
