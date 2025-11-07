@@ -100,12 +100,6 @@ ctr_prediction_appier/
 
 ## 8. PySpark Aggregation Demo
 
-To showcase **PySpark** skills, the project includes a small ETL-style job that
-reads the CTR logs with Spark and computes aggregated CTR metrics by campaign,
-country, device, and slot.
-
-### Run PySpark aggregation
-
 ```bash
 spark-submit src/pyspark_ctr_agg.py \
   --input data/ctr_logs.csv \
